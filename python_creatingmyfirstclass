@@ -1,0 +1,25 @@
+# blueprint
+class Pet:
+    pass
+
+# creating objects
+luna = Pet()
+buddy = Pet()
+#my object
+kyra = Pet()
+
+# giving each object its own data
+luna.name = "Luna"
+luna.age = 4
+
+buddy.name = "Buddy"
+buddy.age = 2
+#my object data
+kyra.name = "Kyra"
+kyra.age = 8
+
+print(luna.name, luna.age)
+print(buddy.name, buddy.age)
+print(kyra.name, kyra.age)
+
+#I gave my object kyra the name Kyra and age 8 as she is my real dog
